@@ -1,0 +1,12 @@
+server:
+  port: 8084
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/order
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: suchhanda
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: postgresql
